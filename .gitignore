@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Python bytecode
+KNN/__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Other unnecessary files
+.DS_Store
